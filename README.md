@@ -34,6 +34,14 @@ If you want to restart an existing demo app, navigate to the `workarea-demo/` di
 docker-compose up
 ```
 
+If you prefer to run it in the background:
+
+```bash
+docker-compose up -d
+```
+
+This repo includes container **healthchecks**, so `docker-compose ps` will show when Mongo/Redis/Elasticsearch are healthy.
+
 To reseed your application, ensure your containers are up, and run:
 
 ```bash
